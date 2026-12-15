@@ -74,6 +74,7 @@ Saat router dipasang tidak langsung dipasang permanen, namun pasang sementara da
 
 ### Hasil
 [Kembali ke daftar isi](#daftar-isi)
+
 Pemilik kost hanya berlangganan 1 ISP dan bisa memberikan kost jaringan yang maksimal dengan budget yang tidak terlalu tinggi.
 
 Router berjalan dengan baik tanpa gangguan apapun, memberikan jaringan maksimal juga kepada penghuni kost.
